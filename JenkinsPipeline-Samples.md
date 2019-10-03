@@ -35,3 +35,4 @@ What is Build automation?
 ### References
 * https://dzone.com/articles/how-to-use-the-jenkins-declarative-pipeline
 * https://dzone.com/articles/how-to-use-the-jenkins-scripted-pipeline
+* https://medium.com/@maxy_ermayank/pipeline-as-a-code-using-jenkins-2-aa872c6ecdce
