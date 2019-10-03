@@ -1,3 +1,5 @@
+![IdealJenkinsPipeline](https://github.com/rajendrapenumalli/JenkinsNotes/blob/master/IdealJenkinsPipeline.png)
+
 What is Build automation?
 1. Build automation is the process of automating the creation of a software build and the associated processes including: 
   * compiling computer source code into binary code, 
