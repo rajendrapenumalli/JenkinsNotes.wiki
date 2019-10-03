@@ -35,6 +35,7 @@ What is Build automation?
 * Send the notification mails
 
 ### References
+* https://medium.com/edureka/jenkins-pipeline-tutorial-continuous-delivery-75a86936bc92
 * https://medium.com/edureka/ci-cd-pipeline-5508227b19ca
 * https://dzone.com/articles/how-to-use-the-jenkins-declarative-pipeline
 * https://dzone.com/articles/how-to-use-the-jenkins-scripted-pipeline
