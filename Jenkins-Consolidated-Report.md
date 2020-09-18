@@ -1,3 +1,22 @@
+### Prepration:
+1. jenkins Groovy plugin
+2. Create properties file : /home/testadmin/automation/ConsolidatedEmailReport.xml
+3. Create Free style Job
+4. Build Step
+   Choose Option:  Execute System Groovy Script
+   Choose Sub option: Groovy Command
+5. Paste Following Script
+6. Crate Job with "monitoring" substring
+
+### Create properties file
+cat consolidatedEmailReport.properties
+##########Email Properties ###########
+from_email=noreply@test.domain.com
+to_email="rpenumalli@test.domain.com"
+cc_email="krishna@test.domain.com"
+
+
+>>>> Script :
 import javax.mail.*
 import javax.mail.internet.*
 import jenkins.model.*
